@@ -1,8 +1,8 @@
-# ShieldLED S1
+# ShieldLED ESP32-S3 Reference Board
 
 **ESP32-S3 controller for addressable LED strips: four channels, 5–12 V input, microSD and USB-C.**
 
-![ShieldLED S1](docs/images/pcb-3d-iso.png)
+![ShieldLED ESP32-S3 Reference Board](docs/images/pcb-3d-iso.png)
 
 The board drives four WS2812/WS2811 strips from an ESP32-S3 with buffered 5 V data lines.
 It's protected against reverse polarity and over-voltage, and can be powered from the input
