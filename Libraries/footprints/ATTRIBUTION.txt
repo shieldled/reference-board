@@ -1,0 +1,223 @@
+Attribution and licensing for Libraries/footprints
+================================================
+
+This file lists every footprint and 3D model in this folder, where each one
+came from (its origin), and under what license it is used.
+
+
+License types used here
+-----------------------
+
+KiCad Libraries License
+    The official KiCad library (symbols, footprints and 3D models) is
+    distributed under the "KiCad Libraries License": Creative Commons
+    Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), with an added
+    exception that electronic designs which merely use the library parts are
+    not considered "Adapted Material" and so are not forced to be shared
+    alike. See https://www.kicad.org/libraries/license/
+
+CERN-OHL-P-2.0 (project-created)
+    Parts created by this project, released under the repository's LICENSE
+    (CERN Open Hardware Licence Version 2 - Permissive).
+
+No explicit license (LCSC / EasyEDA)
+    Component data downloaded from the LCSC / EasyEDA catalog via the
+    easyeda2kicad tool. LCSC publishes these for design use but does not attach
+    an explicit open-source license to the model files.
+
+
+Footprints
+----------
+
+All footprints below are copies of the official KiCad 9 library parts the
+design was drawn with, EXCEPT the microSD socket (the project's own) and the parts marked as
+LCSC / EasyEDA downloads.
+"generator kicad-footprint-generator" vs "generator pcbnew" merely reflects
+how the original KiCad part was authored; both are KiCad library parts.
+
+Capacitor_SMD/
+    C_0603_1608Metric.kicad_mod
+    C_0805_2012Metric.kicad_mod
+    C_1206_3216Metric.kicad_mod
+    CP_Elec_6.3x7.7.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Connector_USB/
+    USB_C_Receptacle_HRO_TYPE-C-31-M-12.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Connector_PinHeader_2.54mm/
+    PinHeader_1x03_P2.54mm_Vertical.kicad_mod
+    PinHeader_1x04_P2.54mm_Vertical.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Diode_SMD/
+    D_SMA.kicad_mod
+    D_SOD-123.kicad_mod
+    D_SOD-323.kicad_mod
+    Nexperia_DSN1608-2_1.6x0.8mm.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+esp32controller/
+    microSD_Hroparts_TF-01A.kicad_mod
+        Origin:  Created by this project. Pad positions from JLCPCB's
+                 EasyEDA footprint, pad sizes from the Hroparts TF-01A
+                 manufacturer drawing (LCSC C91145).
+        License: CERN-OHL-P-2.0 (project-created; see LICENSE)
+
+    SW-TH_4P-L7.5-W5.0-P4.50.kicad_mod
+        Origin:  LCSC / EasyEDA component footprint for part C2845270
+                 (HCTL TC-6615-5-260G tactile switch, right-angle, 4-pin
+                 THT), downloaded with the easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+    SW-TH_4P-L6.0-W6.0-P4.50-LS6.5.kicad_mod
+        Origin:  LCSC / EasyEDA component footprint for part C393938
+                 (SHOU HAN TS665CJ tactile switch, 6x6mm, 4-pin THT),
+                 downloaded with the easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+Fiducial/
+    Fiducial_1mm_Mask2mm.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Fuse/
+    Fuse_Littelfuse-NANO2-451_453.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Inductor_SMD/
+    L_Changjiang_FNR5040S.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+LED_SMD/
+    LED0805-RD_RED.kicad_mod
+        Origin:  LCSC / EasyEDA component footprint for part C965812
+                 (XINGLIGHT XL-2012SURC, red 0805 LED), downloaded with the
+                 easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+MountingHole/
+    MountingHole_3.2mm_M3.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Package_SON/
+    Diodes_PowerDI3333-8.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Package_SO/
+    TSSOP-20_4.4x6.5mm_P0.65mm.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Package_TO_SOT_SMD/
+    SOT-23.kicad_mod
+    SOT-23-6.kicad_mod
+    SOT-89-3.kicad_mod
+    TSOT-23-6.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+Resistor_SMD/
+    R_0603_1608Metric.kicad_mod
+    R_Array_Convex_4x0603.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+RF_Module/
+    ESP32-S3-WROOM-1.kicad_mod
+        Origin:  KiCad 9 official library, then modified by this project:
+                 thermal-via drills enlarged from 0.2 mm to 0.3 mm (JLCPCB's
+                 minimum drill).
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+TerminalBlock_Phoenix/
+    TerminalBlock_WJ500V-5.08-2P.kicad_mod
+        Origin:  LCSC / EasyEDA component footprint for part C8465
+                 (WJ500V-5.08-2P 2-pin 5.08 mm terminal block), downloaded
+                 with the easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+TestPoint/
+    TestPoint_Pad_D1.0mm.kicad_mod
+        Origin:  KiCad 9 official library
+        License: KiCad Libraries License (CC BY-SA 4.0 + exception)
+
+
+3D models
+---------
+
+Files physically stored in this folder:
+
+esp32controller.3dshapes/
+    microSD_Hroparts_TF-01A.step
+    microSD_Hroparts_TF-01A.wrl
+        Origin:  LCSC / EasyEDA component model for part C91145
+                 (Hroparts TF-01A microSD socket), downloaded with the
+                 easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+    SW-TH_4P-L7.5-W5.0-P4.50.step
+    SW-TH_4P-L7.5-W5.0-P4.50.wrl
+        Origin:  LCSC / EasyEDA component model for part C2845270
+                 (HCTL TC-6615-5-260G tactile switch), downloaded with the
+                 easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+    SW-TH_4P-L6.0-W6.0-P4.50-LS6.5.step
+    SW-TH_4P-L6.0-W6.0-P4.50-LS6.5.wrl
+        Origin:  LCSC / EasyEDA component model for part C393938
+                 (SHOU HAN TS665CJ tactile switch), downloaded with the
+                 easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+LED_SMD.3dshapes/
+    LED0805-RD_RED.step
+    LED0805-RD_RED.wrl
+        Origin:  LCSC / EasyEDA component model for part C965812
+                 (XL-2012SURC, red 0805 LED), downloaded with the
+                 easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+Connector_USB.3dshapes/
+    USB_C_Receptacle_HRO_TYPE-C-31-M-12.step
+    USB_C_Receptacle_HRO_TYPE-C-31-M-12.wrl
+        Origin:  LCSC / EasyEDA component model for part C165948
+                 (HRO TYPE-C-31-M-12 USB-C receptacle), downloaded with the
+                 easyeda2kicad tool. Fills the gap left by the KiCad 9
+                 library, which ships no 3D model for this footprint.
+        License: No explicit license (LCSC / EasyEDA download)
+
+Fuse.3dshapes/
+    Fuse_Littelfuse-NANO2-451_453.step
+    Fuse_Littelfuse-NANO2-451_453.wrl
+        Origin:  LCSC / EasyEDA component model for part C99548 (Littelfuse
+                 NANO2 451/453 SMD fuse; package-identical for the 2 A part
+                 C99547 used on the board), downloaded with the easyeda2kicad
+                 tool. Fills the gap left by the KiCad 9 library, which ships
+                 no 3D model for this footprint.
+        License: No explicit license (LCSC / EasyEDA download)
+
+TerminalBlock_Phoenix.3dshapes/
+    TerminalBlock_WJ500V-5.08-2P.step
+    TerminalBlock_WJ500V-5.08-2P.wrl
+        Origin:  LCSC / EasyEDA component model for part C8465
+                 (WJ500V-5.08-2P terminal block), downloaded with the
+                 easyeda2kicad tool.
+        License: No explicit license (LCSC / EasyEDA download)
+
+Referenced but not stored here:
+
+The KiCad 9 library footprints above reference their 3D models through the
+${KICAD9_3DMODEL_DIR} path variable, i.e. the installed KiCad 9 library 3D
+models. Those models are part of the KiCad 9 library and are covered by the
+same KiCad Libraries License (CC BY-SA 4.0 + exception); they are not copied
+into this repository.

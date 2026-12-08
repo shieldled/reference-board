@@ -1,0 +1,27 @@
+# IDE
+.serena/
+
+# Python
+__pycache__/
+*.pyc
+
+# KiCad lock files (created while a file is open in the editor)
+~*.lck
+
+# KiCad autosave files
+_autosave-*
+
+# KiCad autosave backup projects
+*-backups/
+
+# KiCad footprint info cache
+fp-info-cache
+
+# Kicad Backups Folder
+esp32controller-backups
+
+# Kicad Temporary Unsaved
+*-unsaved-export*
+
+# KiCad per-user view settings
+*.kicad_prl
